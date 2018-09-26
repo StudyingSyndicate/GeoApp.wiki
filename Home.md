@@ -3,7 +3,7 @@
 
 ## [Галерея №1](https://murhafsousli.github.io/ngx-gallery/#/)
 ## [Галерея №2](https://github.com/lukasz-galka/ngx-gallery)
-## [Галерея №3](https://www.npmjs.com/package/ng-simple-slideshow)
+## [Галерея №3 (актуальная 26.09.18)](https://www.npmjs.com/package/ng-simple-slideshow)
 ## [Гугл Карта для Ангуляра](https://angular-maps.com)
 ## [Leaflet Map](https://leafletjs.com/examples.html)
 
